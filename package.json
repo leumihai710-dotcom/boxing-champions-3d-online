@@ -1,0 +1,1 @@
+{"description":"Server online real pentru BOXING CHAMPIONS 3D: camere cu cod, meci 1v1, clasament, cluburi. Fara dependente externe.","engines":{"node":">=18"},"main":"server.js","name":"boxing-champions-3d-online","private":true,"scripts":{"start":"node server.js","test":"node test/test.js"},"version":"1.0.0"}

@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: boxing-champions-3d-online
+    runtime: node
+    plan: free
+    buildCommand: echo "Fara dependente externe"
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
